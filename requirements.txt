@@ -1,0 +1,15 @@
+presidio-analyzer==2.2.363
+presidio-anonymizer==2.2.363
+presidio-image-redactor==0.0.59
+presidio-structured==0.0.7
+spacy==3.8.13
+pandas==2.3.3
+pillow==12.0.0
+Faker==40.19.1
+pytesseract==0.3.13
+
+# after installing requirements, download the spaCy model presidio-analyzer uses:
+#   python -m spacy download en_core_web_lg
+#
+# presidio-image-redactor also needs the Tesseract OCR binary on PATH
+# (Windows: https://github.com/UB-Mannheim/tesseract/wiki)
